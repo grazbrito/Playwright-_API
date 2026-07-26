@@ -1,12 +1,11 @@
-.github/workflows/playwright.yml
-
 name: Playwright API Tests (Windows)
 
 on:
   push:
-    branches: [ "main" ]
+    branches: ["main"]
+
   pull_request:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   api-tests:
