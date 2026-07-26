@@ -6,7 +6,7 @@ import { gerarUsuario } from '../../utils/faker';
 
 
 
-test.only('METODO GET', async ({ request }) => {
+test('METODO GET', async ({ request }) => {
   const usuariosApi = new UsuariosApi(request);
 
   const response = await usuariosApi.listarUsuarios();
